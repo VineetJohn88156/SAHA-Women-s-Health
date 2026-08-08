@@ -1,0 +1,6 @@
+{
+  "name": "Saha - Women's Health Platform",
+  "description": "Your trusted companion for women's health. Intelligent cycle tracking, ovulation predictions, AI health assistance, doctor consultations, and educational resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
